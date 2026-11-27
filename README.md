@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hazem 👋
 
-<!--
-**hazemfarouk2003/hazemfarouk2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm from Egypt. I studied tourism and hotels, then taught myself AI and development. I like building things that talk, think and help people.
 
-Here are some ideas to get you started:
+أهلاً بيك! أنا بتعلّم وببني كل يوم، ويا رب أوصل لمنصة ذكاء اصطناعي بالعربي.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- **Rebo** (now): a Telegram assistant that speaks Egyptian Arabic.
+- **Dark Zoma** (next): an Arabic-first AI platform. Still early, nothing to show yet.
+
+## What I'm into
+AI, entrepreneurship and psychology.
+
+## Learning
+I'm also working on my English, so feedback is welcome.
+
+## Say hi
+Open an issue or a discussion on any repo of mine.
